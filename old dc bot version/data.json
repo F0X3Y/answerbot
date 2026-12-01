@@ -1,0 +1,94 @@
+{
+    "1308443516673982484" : {
+        "radioSettings": {
+            "radioChannels": {
+                "Radio 1": "https://icast.connectmedia.hu/5201/live.mp3"
+            },
+            "defaultRadioChannelID": 1383486530303164516            
+        },
+        "staffRoles": [1363883568312483871],
+        "statusChannelSettings": {
+            "feature": true,
+            "statusChannelID": 1389927221128331407
+        },
+        "logSettings": {
+            "feature": true,
+            "logChannel": 1514333110534148207,
+            "logTypes": {
+                "joinLeave": true,
+                "messageDelete": true,
+                "messageEdit": true,
+                "voiceStateUpdate": true
+            }
+        },
+        "passPhraseSettings": {
+            "feature": true,
+            "passPhrase": "passphrase"
+        },
+        "commandSettings":{
+            "sayCommand": {
+                "feature": true,
+                "modonly": false
+            },
+            "csayCommand": {
+                "feature": true,
+                "modonly": true
+            },
+            "funfactCommand": {
+                "feature": true,
+                "modonly": true
+            },
+            "infoCommand": {
+                "feature": true,
+                "modonly": false
+            },
+            "ping": {
+                "feature": true,
+                "modonly": false
+            },
+            "wordletCommand": {
+                "feature": true,
+                "modonly": false
+            }
+        },
+        "responseSettings": {
+            "feature": true,
+            "responses": {
+                "misi buzi": ["Egyet értek.","100% real","Facts.","Smart","Fr","Mikor nem?","https://images-ext-1.discordapp.net/external/lMABAcXWVB_BXrt0T9JzvHhRNFPubhRORthHh_ArvUU/https/media.tenor.com/H-OogwwoIhIAAAPo/the-peak-the-boys.mp4"],
+                "air fryer": ["Túl olcsó vagy neki. Hagyd édes...","Éppen veri. Majd veled is foglalkozik.","Nagyon kicsi a fasza, de erős.","Buzi","Anyádban","████║░░░████████████║\n████║░░░████████████║\n ████║░░░████╔═══════╝\n ████║░░░████║░░░░░░░░\n ████████████████████╗\n ████████████████████║\n ╚═══════████╔═══████║\n ░░░░░░░░████║░░░████║\n ████████████║░░░████║\n████████████║░░░████║","https://cdn.discordapp.com/attachments/1369984431384956958/1377881373766979675/Polish_20250521_145229856.gif?ex=6864c387&is=68637207&hm=04d849784ef8312fef164eb7a883a71b04cfb62794a8615c8791d5661d20e4f4&"],
+                "pride month": ["Misi hónapja","https://cdn.discordapp.com/attachments/1307342423000612926/1389646314060386394/image0.gif?ex=6865607b&is=68640efb&hm=ec2c1db4ba99bf7b4950561f77de9313303db6a806ce5240eb54c4d5adef4da5&"],
+                "valaki vc?": ["Szerezz barátokat elsőnek","Kys","Get some friends first","Nem","Nincsenek barátaid","# ERROR!! NO FRIENDS DETECTED!!","https://cdn.discordapp.com/attachments/1316748179441717248/1389650049881084015/gangs-all-here-spongebob.gif?ex=686563f6&is=68641276&hm=ffbad02fad5d34549fb950b98c5b0389502766f0b9ae40f43d34085c21eef49c&"],
+                "valaki voice?": ["Szerezz barátokat elsőnek","Kys","Get some friends first","Nem","Nincsenek barátaid","# ERROR!! NO FRIENDS DETECTED!!","https://cdn.discordapp.com/attachments/1316748179441717248/1389650049881084015/gangs-all-here-spongebob.gif?ex=686563f6&is=68641276&hm=ffbad02fad5d34549fb950b98c5b0389502766f0b9ae40f43d34085c21eef49c&"],
+                "ok": ["Ok","https://cdn.discordapp.com/attachments/1307342423000612926/1389645477468831864/image1.gif?ex=68655fb4&is=68640e34&hm=b883b8f2cd44d848342b714e6d513bf091cecd32e8f7c376d0dbc17a6b58e3c1&","https://cdn.discordapp.com/attachments/1307342423000612926/1389645477162651658/image0.gif?ex=68655fb4&is=68640e34&hm=7f9469efaf7349b748cae4f8c290717f6c0a1ba9ee91a3c6444d476bbc9bacbe&","Okes"],
+                "misi": ["buzi","hülye","100% certified buzi","No friends","Pride Month","[Misi weblap here](https://www.pornhub.com)","https://cdn.discordapp.com/attachments/1307342423000612926/1389646728403357706/image0.gif?ex=686560de&is=68640f5e&hm=c58c6bc5e2bf3bf36ff59c7679b486f4690e97a2d2f47a06d002f7dca74442e8&","https://cdn.discordapp.com/attachments/1372960195650650215/1415747049227288700/Screenshot_2025-09-07-20-36-46-792_com.zhiliaoapp.musically-edit.jpg?ex=68c454af&is=68c3032f&hm=5cc667642d0dc885e13b98918bda40d656b5c6b946417586d201254507809869&"],
+                "aron": ["Most ver az anyádba","Kys (Keep Yourslef Safe)","Durran","Zoli bántalmazója","Auf der Heide blüht ein kleines Blümelein\nUnd das heißt: \"Erika\"\nEins von hunderttausend kleinen Bienelein\nWird umschwärmt\nErika\nDenn ihr Herz ist voller Süßigkeit\nZarter Duft entströmt dem Blütenkleid\nAuf der Heide blüht ein kleines Blümelein\nUnd das heißt: \"Erika\"\nIn der Heimat wohnt ein kleines Mädelein\nUnd das heißt: \"Erika\"\nDieses Mädel ist mein treues Schätzelein\nUnd mein Glück: \"Erika\"\nWenn das Heidekraut Rot-Lila blüht\nSinge ich, zum Gruß, ihr dieses Lied\nAuf der Heide blüht ein kleines Blümelein\nUnd das heißt: \"Erika\""],
+                "zoli": ["Csapja","A golyóit nyalja","Hónaponként","Hídba dobják","500 Tons","https://cdn.discordapp.com/attachments/1308443518037000325/1374846639075885096/Screenshot_2025-05-21-22-27-46-310_com.zhiliaoapp.musically-edit.gif?ex=6864edf6&is=68639c76&hm=cb81ad2487cb7344752beac42526738f9be69aa86d42edb5f5998a29b0a4ec44&"],
+                "akos": ["ok","Kicsi, de gyenge","All a lec","Nagyon kemeny","Feszul a kakao"],
+                "laci": ["Legjobb","58 éves hülye fasz","Most hagyjad. Éppen anyádda van egy szobában.","Amúgy megölheted magad"],
+                "gyuri": ["Fasz","Bak szar (true)","Zrinyi ahh","Milan babaja","Hercegem","Smuci"],
+                "milan": ["Cigany","No life","Nagy a lec","Cica","Berakja","Dick Master","https://cdn.discordapp.com/attachments/1269384188675620944/1273934932669890590/caption.gif?ex=6864fa5c&is=6863a8dc&hm=2e777233e7492ea8593878de042bbce25f01a3a57bbfb83dc82d5bd167383295&"],
+                "miki": ["Fasz huszar","Cotton picker","100% cigany","Melinda (ez mely)","Arisztotelész utódja","Einstein tanár","sigma male","férfiasság jelképe","chico lachowski egypetéjű ikre","szexiség jelképe","30cm lankadva","állva senki sem látja","nő vizesítő","baszható","száradás megakadájozó","ki ti tudja a pi utolsó számjegyét","https://cdn.discordapp.com/attachments/924035409481187380/1356999727765389443/Polish_20250402_124426540.gif?ex=686542fa&is=6863f17a&hm=96d282595133ede629a573e34aa3024ba338823009b40f3bb86218327d1f9692&","https://cdn.discordapp.com/attachments/924035409481187380/1357018862654066859/Polish_20250402_174720509.gif?ex=686554cd&is=6864034d&hm=f597a60b804e20d7f88381a47a634fe714be860d24db9be2f0713d1b22ea993c&","https://cdn.discordapp.com/attachments/1363887632450326612/1367260375824728094/ezgif.com-animated-gif-maker.gif?ex=68650434&is=6863b2b4&hm=9ecb2793d5ffae6f0d785062709a8d727b9746acbe05427cec3bd472afb670f2&"],
+                "marci": ["5³","5^3","De szap anyja van","Nagyon kemény","Duck fethis","Szep unokatesó(sry niki)","Quack","Több van ebből is","Air Fryer vs 5^3 ahh","MelYiK2?2,22???","Air Fryer","Zsófi es Adi lover boy"],
+                "peti": ["iteP","Perverz","Falnak vagott cigany","Fasz meret = 0"],
+                "jani": ["Dick Master","Level 100 cigany boss","Perverz","xxx","Ah, omg","https://media.discordapp.net/attachments/1121756215622508606/1129510451609342072/image0-19-1_1.gif?ex=6864ee54&is=68639cd4&hm=7239c47c2aef82831d856846ac163130e9a39de0d813b241ff8a58ebb2fe2be3&","Dictionary of porn web pages.","Homlok Herold"],
+                "geci": ["Geci","Kys","Shut up lol","Ok"],
+                "lol": ["Anyadba rohogje","End it.","Szopj le.","Hülye geci"],
+                "4": ["https://cdn.discordapp.com/attachments/1195724463963111524/1387752423250202644/4.gif?ex=685fce28&is=685e7ca8&hm=e1f38c05450e10dac4c20633b9361a17b6f0cc316ec26d979ae141f1b1d6fe1e&"],
+                "buzi": ["https://cdn.discordapp.com/attachments/1307342423000612926/1389684846124728361/image0.gif?ex=6865845e&is=686432de&hm=9830c0a2c9d37e1ce33887fc59add6e12c071a6561e99bf3ea7c0860b8bb1fa2&","https://cdn.discordapp.com/attachments/1307342423000612926/1389685360807903232/image2.gif?ex=686584d9&is=68643359&hm=26093109f9f33a391cb4cca82f322697134a67d7559cedac56358cbc8a9580e9&","https://cdn.discordapp.com/attachments/1307342423000612926/1389685360396603562/image1.gif?ex=686584d9&is=68643359&hm=2a12339da91788981f6d1e0d7bb09c746a48dc06f84c1f64bb55aa4db81db2ce&","https://cdn.discordapp.com/attachments/1307342423000612926/1389685359780167680/image0.gif?ex=686584d8&is=68643358&hm=9785eccf50aa052688b162fd5e4bfb87328c44c026c0f9d3047797cb2f84478b&","https://cdn.discordapp.com/attachments/1307342423000612926/1389685067135057940/image0.gif?ex=68658493&is=68643313&hm=985b0b119b9af32c451f12188b3b98e8bb5927ee6e920a7325f1f5249d023173&","https://cdn.discordapp.com/attachments/1307342423000612926/1389685948291481650/image3.gif?ex=68658565&is=686433e5&hm=fd27d10f67bb3d35dfde09aaa6869f562341a86e1648025a3a849db86655598e&","https://cdn.discordapp.com/attachments/1307342423000612926/1389685947855147169/image2.gif?ex=68658565&is=686433e5&hm=524d0981d0c9759f8ded6eabfb07d546289b4d65c062162d84d045a015d039cd&","https://cdn.discordapp.com/attachments/1307342423000612926/1389685947460747394/image1.gif?ex=68658564&is=686433e4&hm=a0c0aadea1f8c60734c602d2e9b17862bac808e9c5fdbab50a243883d4a7a34f&","https://cdn.discordapp.com/attachments/1307342423000612926/1389685947053904013/image0.gif?ex=68658564&is=686433e4&hm=3bdc8743300fe63503b03c4977bcddc798ecd002ef5ac3a64499d7eb2296f7eb&"],
+                "@everyone": ["{user} Anyadat pingelgesd"],
+                "pogacsa": ["Hülye","Fogyatékos","Retardált","Autista","Falnak vágott","Cigány","Pozitív autizmus teszt","No bitches","100% certified cigány","Nincs","Pörögnek a képek","Feszul a kakao"],
+                "pogi": ["Hülye","Fogyatékos","Retardált","Autista","Falnak vágott","Cigány","Pozitív autizmus teszt","No bitches","100% certified cigány","Nincs","Pörögnek a képek","Feszul a kakao"],
+                "dani": ["2 van, nem tudom mit varsz te felkegyelmu","Szanto vs Orovecz ahh","Melyik?","Tobb van btw...","Eppen veri."],
+                "orovecz": ["Tuff block","Történelem lover 200","Erdélyi ember = Magyar ember"],
+                "szanto": ["Kicsi","3 incher","Wither skeleton","Rad elvez","Mi lenne ha lenyalnád?","Nem szereti a ciganyokat <3"],
+                "moonlight": ["Alex","Moonci:mending_heart:","Miskolci cigany","Waiting for Overwatch 3 </3"],
+                "moonci": ["Alex","Moonci:mending_heart:","Miskolci cigany","Waiting for Overwatch 3 </3"],
+                "paleaa": ["Alex","Moonci:mending_heart:","Miskolci cigany","Waiting for Overwatch 3 </3"],
+                "tamas": ["Furry ahh","Hentai fan","Durranogep 3000"],
+                "andras": ["Zoli V2.0","nincs tobb otletem","rizzler","Andrizz","Andris","Andreasz ahogy a volt nemet tanarunk mondana.","Temu user","Andráció","Ráció"],
+                "andris": ["Zoli V2.0","nincs tobb otletem","rizzler","Andrizz","András","Andreasz ahogy a volt nemet tanarunk mondana.","Temu user","Andráció","Ráció"],
+                "crazy": ["CRAZY?? I was crazy once. They locked me in a room. A rubber room. A rubber room with rats. And rats make me crazy. ***CRAZY???***","crazy","CRAZY??","rats","I was crazy once...","Me? Crazy? No! You are crazy! I don't know what you are talking about crazy person."]
+            }
+        }
+    }
+}
